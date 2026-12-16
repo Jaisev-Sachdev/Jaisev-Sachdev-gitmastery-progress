@@ -23,5 +23,14 @@
     "completed_at": 1797412926.153151,
     "comments": [],
     "status": "Completed"
+  },
+  {
+    "exercise_name": "remote-control",
+    "started_at": 1797422222.610287,
+    "completed_at": 1797422235.975509,
+    "comments": [
+      "That is not the right Github url!"
+    ],
+    "status": "Incomplete"
   }
 ]
